@@ -913,7 +913,7 @@ function removeWash(name){
 
 var PRINTER='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></svg>';
 function invBtn(w){var t=INV[state.settings.lang==="en"?"en":"ar"].btn;return '<button type="button" class="icon-btn inv" data-invoice="'+esc(w.id)+'" title="'+t+'" aria-label="'+t+'">'+PRINTER+'</button>'}
-function delBtn(w){return '<button type="button" class="icon-btn" data-del="'+esc(w.id)+'">'+TRASH+'<span>'+L().log.del+'</span></button>'}
+function delBtn(w){return '<button type="button" class="icon-btn" data-del="'+esc(w.id)+'">'+TRASH+'<span>'+'</span></button>'}
 
 function stateMsg(){
   var l=L();
